@@ -25,11 +25,7 @@ The page where members can access useful links and applications such as:
 
 There is also information about lockers, including location, cost, and a contact form.
 
-## FAQ Page
-## Calendar Page
 ## Corporate Page
 
 A page aimed at our current and potential sponsors. It has a table of sponsorship levels and corresponding benefits, as well as a button to contact our corporate officers. The bottom of the page also has the logos of our current sponsors.
-
-## Forms Page
 
