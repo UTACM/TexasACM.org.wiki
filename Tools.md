@@ -1,5 +1,3 @@
-# Tools
-
 This is a list of tools (software) that are used to maintain `texasacm.org`
 
 ## Text Editor
