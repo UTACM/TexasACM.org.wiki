@@ -1,3 +1,8 @@
+## Calendar Page
+A live calendar that keeps track of upcoming talks, meetings, social events, and competitions.
+
+## FAQ Page
+A collection of answers to frequently asked questions about Texas ACM.
+
 ## Forms Pages
-## Sign In Page
-## TinyURL Page
+The central location for all of the Google Forms that are currently "active".
