@@ -1,5 +1,3 @@
-# TexasACM.org
-
 ![banner](https://www.texasacm.org/images/slideshow/banner.jpg)
 
 ### Welcome to the `texasacm.org` wiki!
