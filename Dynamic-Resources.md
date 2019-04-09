@@ -5,7 +5,7 @@ In order to set one up, you first have to create a Google Sheet. You will need t
 Now Click `File > Publish to the Web...` Ensure it says “Link”, “Entire Document”, “Web page”, “Automatically republish when changes are made” then click Publish.
 
 Next, you are ready to write the JavaScript file. Create one or copy an existing file. The JavaScript file will follow the following format:
-```
+```javascript
      var public_spreadsheet_url = "url of the google sheet";
     window.addEventListener("DOMContentLoaded", init)
 
@@ -41,7 +41,7 @@ Each row of the spreadsheet is addressed with `data[rowNum]`. A specific column 
 In the above example, if I want to get the cell that holds “Name”, I would use `data[0][eventNameCol]`. You should use a foreach loop to easily and cleanly loop through each row of the data.
 
 After you get the data from the sheet, you can make an HTML string and easily inject it into the HTML document with jQuery selectors, or
-```
+```javascript
     Document.getElementById("elementId").innerHTML = "whatever"
 ```
 Be sure to include the JavaScript file you wrote AND Tabletop.js into your HTML file. Otherwise it won’t work.
