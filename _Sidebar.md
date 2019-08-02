@@ -8,3 +8,4 @@
   * Content
     * [[Dynamic Resources]]
     * [[Photos]]
+      * [[Photo Standards]]
