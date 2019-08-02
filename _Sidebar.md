@@ -4,7 +4,9 @@
   * [[Other Pages]]
 * Development
   * [[Tools]]
-  * [[Code Change Process]]
+  * Git
+    * [[Code Change Process]]
+    * [[Issues]]
   * Content
     * [[Dynamic Resources]]
     * [[Photos]]
